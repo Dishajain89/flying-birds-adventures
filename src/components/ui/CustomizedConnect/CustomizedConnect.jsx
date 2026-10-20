@@ -7,7 +7,7 @@ import styles from './CustomizedConnect.module.scss';
 
 export default function CustomizedConnect({
   phone = '+919977995058',
-  whatsapp = '9199779950557',
+  whatsapp = '919977995057',
 }) {
   const waMessage = encodeURIComponent(
     'Hi Flying Birds Adventure! I want to plan a customized trip. Please connect me with a trip captain.'

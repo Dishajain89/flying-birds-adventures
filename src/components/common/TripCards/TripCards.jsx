@@ -86,7 +86,7 @@ export default function TripCards({
                     <div className={styles.actionBtns}>
                       {/* WhatsApp */}
                       <a
-                        href={`https://wa.me/919999999999?text=${encodeURIComponent(
+                        href={`https://wa.me/919977995057?text=${encodeURIComponent(
                           `Hi Flying Birds! I want to know details for ${trip.name} trip.`
                         )}`}
                         target="_blank"
