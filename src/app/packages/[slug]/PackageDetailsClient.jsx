@@ -348,32 +348,43 @@ const batches = (trip.batchDates || [])
 
           <ThingsToCarry tripType={trip.tripType} />
 
-          {/* =========================
-              IMPORTANT NOTES
-          ========================= */}
+       
+{/* =========================
+    IMPORTANT NOTES
+========================= */}
 
-          <section className={styles.sectionBlock}>
-            <div className={styles.warningCard}>
-              <div className={styles.warningHeader}>
-                <FiAlertTriangle className={styles.warnIcon} />
-                <h3>Important Notes</h3>
-              </div>
+<section className={styles.sectionBlock}>
+  <div className={styles.warningCard}>
+    <div className={styles.warningHeader}>
+      <FiAlertTriangle className={styles.warnIcon} />
+      <h3>Important Notes</h3>
+    </div>
 
-              <ul>
-                <li>
-                  Trip itinerary may change depending on
-                  weather and local conditions.
-                </li>
-                <li>
-                  Please follow the instructions shared by
-                  the trip coordinator.
-                </li>
-                <li>
-                  Carry valid ID proof during the trip.
-                </li>
-              </ul>
-            </div>
-          </section>
+    {/* Common Important Notes */}
+    <ul>
+      <li>
+        Trip itinerary may change depending on
+        weather and local conditions.
+      </li>
+      <li>
+        Please follow the instructions shared by
+        the trip coordinator.
+      </li>
+      <li>
+        Carry valid ID proof during the trip.
+      </li>
+    </ul>
+
+    {/* Additional Trip-Specific Important Notes */}
+    {trip.additionalImportantNotes?.trim() && (
+      <div className={styles.additionalNotes}>
+        <h4>Additional Important Note</h4>
+        <p>{trip.additionalImportantNotes}</p>
+      </div>
+    )}
+  </div>
+</section>
+
 
           {/* FAQ - STATIC */}
           <section className={styles.sectionBlock}>
